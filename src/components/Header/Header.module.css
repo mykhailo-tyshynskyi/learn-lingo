@@ -1,0 +1,90 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 128px;
+  }
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  line-height: 1.25;
+}
+
+.nav a {
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 100%;
+  height: 2px;
+  background-color: #9fbaae;
+
+  transform: scaleX(0);
+  transition: transform 200ms ease;
+}
+
+.nav a.active::after {
+  transform: scaleX(1);
+}
+
+.auth {
+  display: flex;
+  gap: 16px;
+}
+
+.logBTN {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  font-weight: 700;
+  line-height: 1.25;
+  background-color: transparent;
+  stroke: #9fbaae;
+  fill: none;
+  transition: stroke 250ms ease;
+}
+
+.logBTN:hover,
+.logBTN:focus {
+  stroke: #cbded3;
+}
+
+.regBTN {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 166px;
+  height: 48px;
+  border-radius: 12px;
+  background: #121417;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #fff;
+  transition:
+    background-color 250ms ease,
+    color 250ms ease;
+}
+
+.regBTN:hover,
+.regBTN:focus {
+  background-color: #cbded3;
+  color: #121417;
+}

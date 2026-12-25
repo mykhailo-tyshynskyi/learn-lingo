@@ -11,14 +11,34 @@ function Header() {
       </NavLink>
 
       <nav className={css.nav}>
-        <NavLink to="/">Home</NavLink>
-        <NavLink to="/teachers">Teachers</NavLink>
-        <NavLink to="/favorites">Favorites</NavLink>
+        <NavLink
+          to="/"
+          className={({ isActive }) => `${isActive ? css.active : undefined}`}
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/teachers"
+          className={({ isActive }) => `${isActive ? css.active : undefined}`}
+        >
+          Teachers
+        </NavLink>
+        <NavLink
+          to="/favorites"
+          className={({ isActive }) => `${isActive ? css.active : undefined}`}
+        >
+          Favorites
+        </NavLink>
       </nav>
 
       <div className={css.auth}>
-        <button type="button">Log in</button>
-        <button type="button">Registration</button>
+        <button type="button" className={css.logBTN}>
+          <Icon id="icon-log-in" width={20} height={20} />
+          Log in
+        </button>
+        <button type="button" className={css.regBTN}>
+          Registration
+        </button>
       </div>
     </header>
   );
