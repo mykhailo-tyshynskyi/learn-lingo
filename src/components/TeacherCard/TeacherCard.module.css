@@ -1,0 +1,173 @@
+.card {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 24px;
+}
+.content {
+  display: flex;
+  gap: 48px;
+  
+}
+.wraperCircle {
+  display: flex;
+ flex-shrink: 0;
+  border: 3px solid #CBDED3;
+  border-radius: 100%;
+  width: 120px;
+  height: 120px;
+  padding: 12px;
+}
+.wraperCircle img {
+  display: block;
+  border-radius: 100%;
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  position: relative;
+  width: 100%;
+ font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.topLine {
+  position: absolute;
+  top: 0;
+  right: 0;
+  line-height: 1;
+}
+
+.topList {
+  display: flex;
+  align-items: center;
+}
+.topList li {
+    display: inline-flex;
+    padding: 0 16px;
+  margin: 4px 0;
+  border-right: 1px solid rgb(18, 20, 23, 0.2);
+}
+.topList li:last-child {
+  padding-right: 0;
+  border-right: none;
+}
+
+.bookIcon {
+    display: flex;
+   
+   margin-right: 8px;
+   width: 16px;
+   height: 16px;
+    
+}
+
+
+.accent {
+color: #38cd3e;
+}
+
+.subTitle{font-weight: 500;
+font-size: 16px;
+line-height: 1.5;
+color: #8a8a89;
+margin-bottom: 8px;
+}
+
+.name{font-weight: 500;
+font-size: 24px;
+line-height: 1;
+margin-bottom: 32px;
+}
+
+.underline{
+    text-decoration: underline;
+text-decoration-skip-ink: none;
+}
+
+.readMore{
+    background-color: transparent;
+    padding: 0;
+    margin-top: 6px;
+    margin-bottom: 32px;
+      text-decoration: underline;
+
+}
+
+.readMore:hover,
+.readMore:focus{
+    color:#8a8a89 ;
+      text-decoration: none;
+
+}
+
+.levels{
+    display: flex;
+    flex-wrap: wrap;
+    gap:8px;
+}
+
+.levels li{
+display: flex;
+height: 32px;
+align-items: center;
+border: 1px solid rgba(18, 20, 23, 0.2);
+border-radius: 35px;
+padding: 0 12px;
+}
+
+.levels li:first-child{
+    background-color:  #9fbaae;
+    border: none;
+}
+
+.expandedContent{
+    margin-top: 16px;
+}
+
+.experience{
+    font-weight: 400;
+    margin-bottom: 32px;
+}
+
+.reviews{
+    display: flex;
+    flex-direction: column;
+    row-gap: 32px;
+    margin-bottom: 32px;
+}
+
+.avatar{
+    height: 44px;
+    width: 44px;
+    border-radius: 50%;
+}
+.reviews .wraper{
+    display: flex;
+    column-gap: 12px;
+    margin-bottom: 16px;
+}
+
+.reviews .subTitle{
+   margin-bottom: 2px;
+}
+
+.bookButton{
+    border-radius: 12px;
+display: flex;
+align-items: center;
+justify-content: center;
+width: 232px;
+height: 60px;
+background-color: #9fbaae;
+color: #121417;
+transition: background-color 250ms ease ;
+margin-top: 32px;
+}
+
+.bookButton:hover,
+.bookButton:focus{
+    background-color: #CBDED3;
+}

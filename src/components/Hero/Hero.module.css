@@ -51,7 +51,6 @@
 
 .link {
   display: flex;
-
   cursor: pointer;
   width: 267px;
   height: 60px;
@@ -62,8 +61,12 @@
   font-weight: 700;
   font-size: 18px;
   line-height: 1.56;
+  transition: background-color 250ms ease;
 }
 
+.link:hover, .link:focus {
+  background-color: #cbded3;
+}
 .heroIMG {
   display: block;
   height: 530px;
@@ -71,5 +74,4 @@
   border-radius: 30px;
   background-color: #cbded3;
   object-fit: cover;
-
 }

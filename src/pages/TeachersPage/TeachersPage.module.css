@@ -1,0 +1,12 @@
+ .wraper {
+    background-color: rgb(18, 20, 23, 0.05);
+    
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    padding: 32px 128px 64px; 
+}
