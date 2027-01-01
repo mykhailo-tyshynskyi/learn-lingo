@@ -3,6 +3,7 @@ import HomePage from "./pages/HomePage";
 import TeachersPage from "./pages/TeachersPage";
 import FavoritesPage from "./pages/FavoritesPage";
 import Layout from "./components/Layout/Layout";
+import PrivateRoute from "./components/PrivateRoute/PrivateRoute";
 
 function App() {
   return (
@@ -10,7 +11,9 @@ function App() {
       <Route path="/" element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="/teachers" element={<TeachersPage />} />
-        <Route path="/favorites" element={<FavoritesPage />} />
+        <Route element={<PrivateRoute />}>
+          <Route path="favorites" element={<FavoritesPage />} />
+        </Route>
       </Route>
     </Routes>
   );

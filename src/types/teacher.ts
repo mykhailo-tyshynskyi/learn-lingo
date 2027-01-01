@@ -6,6 +6,7 @@ reviewer_avatar?: string
 }
 
 export interface Teacher {
+  id: string;
   name: string;
   surname: string;
   languages: string[];

@@ -3,7 +3,7 @@ import type { Teacher } from "../../types/teacher";
 import css from "./TeacherCard.module.css";
 import { BsBook } from "react-icons/bs";
 import defaultAvatar from "../../assets/images/Avatar.webp"
-
+import FavoriteButton from "../FavoriteButton/FavoriteButton";
 interface TeacherCardProps {
   teacher: Teacher;
 }
@@ -29,6 +29,7 @@ export default function TeacherCard({ teacher }: TeacherCardProps) {
             <li>⭐ Rating: {teacher.rating}</li>
             <li>Price / 1 hour:&nbsp;<span className={css.accent}>{teacher.price_per_hour}$</span></li>
             </ul>
+            <FavoriteButton/>
           </div>
 
           <p className={css.subTitle}>Languages</p>

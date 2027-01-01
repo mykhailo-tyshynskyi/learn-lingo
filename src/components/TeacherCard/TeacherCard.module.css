@@ -38,6 +38,8 @@
   top: 0;
   right: 0;
   line-height: 1;
+  display: flex;
+  column-gap: 64px;
 }
 
 .topList {
@@ -68,6 +70,8 @@
 .accent {
 color: #38cd3e;
 }
+
+
 
 .subTitle{font-weight: 500;
 font-size: 16px;
@@ -171,3 +175,4 @@ margin-top: 32px;
 .bookButton:focus{
     background-color: #CBDED3;
 }
+
