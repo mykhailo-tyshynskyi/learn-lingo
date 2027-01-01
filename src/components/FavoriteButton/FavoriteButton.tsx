@@ -1,12 +1,17 @@
-import { useState } from "react";
 import css from "./FavoriteButton.module.css";
 import Icon from "../Icon/Icon";
 import { useAuth } from "../../context/AuthContext";
 import toast from "react-hot-toast";
+import { useFavorites } from "../../context/FavoritesContext";
 
-export default function FavoriteButton() {
-  const [isFavorite, setIsFavorite] = useState(false);
-    const { user } = useAuth();
+interface FavoriteButtonProps {
+  teacherId: string;
+}
+
+export default function FavoriteButton({ teacherId }: FavoriteButtonProps) {
+  const { user } = useAuth();
+  const { favoriteIds, toggleFavorite } = useFavorites();
+  const isFavorite = favoriteIds.includes(teacherId);
 
   const handleFavoriteClick = () => {
     if (!user) {
@@ -14,7 +19,7 @@ export default function FavoriteButton() {
       return;
     }
 
-    setIsFavorite((prev) => !prev);
+    toggleFavorite(teacherId);
   };
 
   return (
@@ -24,7 +29,12 @@ export default function FavoriteButton() {
       onClick={handleFavoriteClick}
       aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}
     >
-      <Icon id="fav-normal" width={26} height={26} className={isFavorite ? css.active : css.icon}/>
-     </button>
+      <Icon
+        id="fav-normal"
+        width={26}
+        height={26}
+        className={isFavorite ? css.active : css.icon}
+      />
+    </button>
   );
 }

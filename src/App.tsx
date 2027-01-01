@@ -5,6 +5,7 @@ import FavoritesPage from "./pages/FavoritesPage";
 import Layout from "./components/Layout/Layout";
 import PrivateRoute from "./components/PrivateRoute/PrivateRoute";
 
+
 function App() {
   return (
     <Routes>

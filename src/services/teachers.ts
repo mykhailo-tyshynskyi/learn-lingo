@@ -11,6 +11,11 @@ export const getTeachers = async (): Promise<Teacher[]> => {
     return [];
   }
 
-  return Object.values(snapshot.val()) as Teacher[];
+  const teachersData = snapshot.val() as Record<string, Omit<Teacher, "id">>;
+
+  return Object.entries(teachersData).map(([id, teacher]) => ({
+    id,
+    ...teacher,
+  }));
 };
 

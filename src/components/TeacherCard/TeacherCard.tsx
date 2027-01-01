@@ -29,7 +29,7 @@ export default function TeacherCard({ teacher }: TeacherCardProps) {
             <li>⭐ Rating: {teacher.rating}</li>
             <li>Price / 1 hour:&nbsp;<span className={css.accent}>{teacher.price_per_hour}$</span></li>
             </ul>
-            <FavoriteButton/>
+            <FavoriteButton  teacherId={teacher.id}/>
           </div>
 
           <p className={css.subTitle}>Languages</p>
